@@ -1,0 +1,21 @@
+{
+  "name": "@credcli/hash",
+  "version": "0.1.0",
+  "description": "Calculate IPFS CIDv0 hashes from strings, buffers, or files — no IPFS node required",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./cli": "./cid.js"
+  },
+  "bin": {
+    "credcli-hash": "./cid.js"
+  },
+  "files": [
+    "index.js",
+    "cid.js",
+    "skill.md"
+  ],
+  "dependencies": {
+    "ipfs-only-hash": "^4.0.0"
+  }
+}

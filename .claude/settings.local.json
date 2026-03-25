@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node dist/cli.mjs \"hello world\")",
+      "Bash(node dist/cli.mjs --stdin)"
+    ]
+  }
+}
